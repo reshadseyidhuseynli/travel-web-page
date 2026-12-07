@@ -1,0 +1,21 @@
+---
+const target = `${import.meta.env.BASE_URL}en/`;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="refresh" content={`0;url=${target}`} />
+    <meta name="robots" content="noindex" />
+    <title>Travel to Azerbaijan</title>
+    <link rel="canonical" href={target} />
+  </head>
+  <body>
+    <p>Redirecting to the English version…</p>
+    <script is:inline>
+      const refresh = document.querySelector('meta[http-equiv="refresh"]');
+      const destination = refresh?.getAttribute('content')?.replace(/^0;url=/, '') || './en/';
+      window.location.replace(destination);
+    </script>
+  </body>
+</html>
