@@ -1,7 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Header from '../../components/Header.astro';
-import ContactIcon from '../../components/ContactIcon.astro';
 import SocialLinks from '../../components/SocialLinks.astro';
 import VehicleIcon from '../../components/VehicleIcon.astro';
 import { content } from '../../data/content';
@@ -18,7 +17,7 @@ const wa = whatsappHref('en');
       <section class="services-section section-pad" id="services"><div class="container"><div class="section-heading split-heading"><div><p class="eyebrow">{page.services.eyebrow}</p><h2>{page.services.title}</h2></div><p>{page.services.text}</p></div><div class="service-grid">{page.services.items.map((service, index) => <article class="service-card"><span class="service-number">0{index + 1}</span><h3>{service.title}</h3><p>{service.text}</p><span class="card-line"></span></article>)}</div></div></section>
       <section class="vehicles-section section-pad" id="vehicles"><div class="container"><div class="section-heading centered-heading"><p class="eyebrow">{page.vehicles.eyebrow}</p><h2>{page.vehicles.title}</h2><p>{page.vehicles.text}</p></div><div class="vehicle-grid">{page.vehicles.items.map((vehicle) => <article class="vehicle-card"><div class="vehicle-art"><VehicleIcon type={vehicle.icon} /></div><h3>{vehicle.title}</h3><p>{vehicle.text}</p></article>)}</div></div></section>
       <section class="destinations-section section-pad"><div class="container"><div class="section-heading split-heading destination-heading"><div><p class="eyebrow">{page.destinations.eyebrow}</p><h2>{page.destinations.title}</h2></div><p>{page.destinations.text}</p></div><div class="destination-grid">{page.destinations.items.map((destination) => <article class="destination-card"><img src={destination.image} alt={destination.alt} width="1000" height="700" loading="lazy" decoding="async" /><div class="destination-copy"><h3>{destination.title}</h3><p>{destination.text}</p></div></article>)}</div></div></section>
-      <section class="contact-section section-pad" id="contact"><div class="container contact-grid"><div><p class="eyebrow eyebrow-light">{page.contactBlock.eyebrow}</p><h2>{page.contactBlock.title}</h2><p class="contact-text">{page.contactBlock.text}</p><a class="button button-light" href={wa}>{page.contactBlock.primary}</a></div><div class="contact-side"><div class="contact-note"><ContactIcon kind="phone" /><p>{page.contactBlock.phone}</p></div><SocialLinks label={page.contactBlock.social} /></div></div></section>
+      <section class="contact-section section-pad" id="contact"><div class="container contact-grid"><div><p class="eyebrow eyebrow-light">{page.contactBlock.eyebrow}</p><h2>{page.contactBlock.title}</h2><p class="contact-text">{page.contactBlock.text}</p><a class="button button-light" href={wa}>{page.contactBlock.primary}</a></div><div class="contact-side"><SocialLinks label={page.contactBlock.social} /></div></div></section>
     </main>
     <footer class="site-footer"><div class="container footer-inner"><div><div class="footer-brand">{brand.arabic}</div><p>{page.footer.note}</p></div><div class="footer-actions"><span>{page.footer.language}</span><a class="active" href={locales.en.path}>English</a><a href={locales.ar.path}>العربية</a><a href={locales.az.path}>Azərbaycan</a></div></div></footer>
   </div>
