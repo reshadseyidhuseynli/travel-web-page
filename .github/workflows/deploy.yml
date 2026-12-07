@@ -21,10 +21,15 @@ jobs:
       SITE_URL: https://reshadseyidhuseynli.github.io/travel-web-page
       BASE_PATH: /travel-web-page/
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-        with:
-          ref: main
+      - name: Download source archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl --fail --location             --header "Authorization: Bearer ${GH_TOKEN}"             --header "Accept: application/vnd.github+json"             --output source.zip             "https://api.github.com/repos/${GITHUB_REPOSITORY}/zipball/main"
+          unzip -q source.zip
+          source_dir="$(find . -maxdepth 1 -type d -name "${GITHUB_REPOSITORY##*/}-*" | head -n 1)"
+          cp -R "${source_dir}/." .
+          rm -rf "${source_dir}" source.zip
 
       - name: Setup Node
         uses: actions/setup-node@v4
