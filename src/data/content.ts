@@ -16,10 +16,12 @@ export type Content = {
   footer: { note: string; language: string };
 };
 
+const assetPath = (path: string) => `${import.meta.env.BASE_URL}${path.replace(/^\\/+, '')}`;
+
 const sharedImages = {
-  baku: '/images/baku.webp',
-  mountains: '/images/maralgol-kapaz.webp',
-  culture: '/images/sheki-palace.webp',
+  baku: assetPath('images/baku.webp'),
+  mountains: assetPath('images/maralgol-kapaz.webp'),
+  culture: assetPath('images/sheki-palace.webp'),
 };
 
 const english: Content = {
