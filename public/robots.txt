@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://reshadseyidhuseynli.github.io/travel-web-page/sitemap-index.xml

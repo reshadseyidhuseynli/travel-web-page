@@ -1,0 +1,28 @@
+---
+import { Image } from 'astro:assets';
+import sedan from '../assets/vehicles/sedan.webp';
+import suv from '../assets/vehicles/suv.webp';
+import minivan from '../assets/vehicles/minivan.webp';
+import minibus from '../assets/vehicles/minibus.webp';
+import type { VehicleCategory } from '../data/content';
+
+interface Props {
+  type: VehicleCategory;
+}
+
+const illustrations = { sedan, suv, minivan, bus: minibus };
+const { type } = Astro.props;
+---
+
+<Image
+  class="vehicle-icon"
+  src={illustrations[type]}
+  alt=""
+  width={256}
+  height={128}
+  densities={[1, 2]}
+  format="webp"
+  quality={82}
+  loading="lazy"
+  decoding="async"
+/>

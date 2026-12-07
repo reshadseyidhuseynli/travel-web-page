@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Azerbaijan landscape</title><desc id="desc">Abstract Caspian coast and mountain landscape</desc>
+  <defs><linearGradient id="sky" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#8cb4b3"/><stop offset=".62" stop-color="#d9c49b"/><stop offset="1" stop-color="#1b5551"/></linearGradient><linearGradient id="sea" x1="0" x2="1"><stop stop-color="#1b5c61"/><stop offset="1" stop-color="#102d3f"/></linearGradient></defs>
+  <rect width="1600" height="1000" fill="url(#sky)"/><circle cx="1210" cy="230" r="92" fill="#f4d59d" opacity=".8"/><path d="M0 595 275 380l180 105 250-250 270 235 240-170 385 250v450H0Z" fill="#326764"/><path d="m0 665 230-155 260 125 235-210 315 175 210-110 350 145v365H0Z" fill="#173c42"/><path d="M0 750c240-55 340-10 560 20 240 34 375-31 585-2 180 24 260 59 455 8v224H0Z" fill="url(#sea)"/><path d="M0 825c230-42 355 35 575 33 230-2 390-54 610-9 180 36 245 52 415 2" fill="none" stroke="#d7b77c" stroke-width="8" opacity=".6"/>
+</svg>

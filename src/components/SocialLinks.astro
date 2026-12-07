@@ -1,0 +1,16 @@
+---
+import ContactIcon from './ContactIcon.astro';
+import { contact } from '../data/site';
+
+interface Props { label: string; }
+const { label } = Astro.props;
+const links = [
+  { kind: 'whatsapp' as const, href: contact.whatsapp ? `https://wa.me/${contact.whatsapp}` : '#contact', text: 'WhatsApp' },
+  { kind: 'phone' as const, href: contact.phone ? `tel:${contact.phone}` : '#contact', text: 'Phone' },
+  { kind: 'instagram' as const, href: contact.instagram || '#contact', text: 'Instagram' },
+  { kind: 'snapchat' as const, href: contact.snapchat || '#contact', text: 'Snapchat' },
+];
+---
+<div class="social-links" aria-label={label}>
+  {links.map((link) => <a class="social-link" href={link.href} aria-label={link.text} target={link.href.startsWith('http') ? '_blank' : undefined} rel={link.href.startsWith('http') ? 'noreferrer' : undefined}><ContactIcon kind={link.kind} /><span>{link.text}</span></a>)}
+</div>

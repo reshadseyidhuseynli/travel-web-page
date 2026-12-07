@@ -1,0 +1,49 @@
+---
+import '../styles/global.css';
+import { brand, locales, type Locale } from '../data/site';
+import type { Content } from '../data/content';
+
+interface Props { locale: Locale; content: Content; }
+const { locale, content } = Astro.props;
+const canonicalPath = locales[locale].path;
+const siteOrigin = Astro.site ?? new URL('https://example.com');
+const canonicalUrl = new URL(canonicalPath, siteOrigin).toString();
+---
+<!doctype html>
+<html lang={locale} dir={locales[locale].dir}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="description" content={content.description} />
+    <meta name="theme-color" content="#102a2a" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="alternate" hreflang="en" href={new URL(locales.en.path, siteOrigin)} />
+    <link rel="alternate" hreflang="ar" href={new URL(locales.ar.path, siteOrigin)} />
+    <link rel="alternate" hreflang="az" href={new URL(locales.az.path, siteOrigin)} />
+    <link rel="alternate" hreflang="x-default" href={new URL(locales.en.path, siteOrigin)} />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={content.title} />
+    <meta property="og:description" content={content.description} />
+    <meta property="og:locale" content={locale === 'ar' ? 'ar_AE' : 'en_US'} />
+    <meta property="og:site_name" content={brand.arabic} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <title>{content.title} | {brand.arabic}</title>
+  </head>
+  <body>
+    <slot />
+    <script is:inline>
+      const header = document.querySelector('[data-header]');
+      const toggle = document.querySelector('[data-menu-toggle]');
+      if (header && toggle) {
+        toggle.addEventListener('click', () => {
+          const open = header.classList.toggle('is-open');
+          toggle.setAttribute('aria-expanded', String(open));
+        });
+        header.querySelectorAll('a').forEach((link) => link.addEventListener('click', () => {
+          header.classList.remove('is-open');
+          toggle.setAttribute('aria-expanded', 'false');
+        }));
+      }
+    </script>
+  </body>
+</html>
