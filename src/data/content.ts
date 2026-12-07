@@ -12,7 +12,7 @@ export type Content = {
   services: { eyebrow: string; title: string; text: string; items: { title: string; text: string }[] };
   vehicles: { eyebrow: string; title: string; text: string; items: { title: string; text: string; icon: VehicleCategory }[] };
   destinations: { eyebrow: string; title: string; text: string; items: { title: string; text: string; image: string; alt: string }[] };
-  contactBlock: { eyebrow: string; title: string; text: string; primary: string; phone: string; social: string };
+  contactBlock: { eyebrow: string; title: string; text: string; primary: string; social: string };
   footer: { note: string; language: string };
 };
 
@@ -47,7 +47,7 @@ const english: Content = {
     { title: 'Maralgol and Mount Kapaz', text: 'Clear mountain water, deep forest, and the wide landscapes of Göygöl.', image: sharedImages.mountains, alt: 'Maralgol lake and Mount Kapaz in Azerbaijan' },
     { title: "Shaki Khan's Palace", text: 'See the detail and character of one of Azerbaijan’s most distinctive historic buildings.', image: sharedImages.culture, alt: "The full facade of Shaki Khan's Palace in Azerbaijan" },
   ] },
-  contactBlock: { eyebrow: 'Start planning', title: 'Tell us what you want to see.', text: 'Send a message on WhatsApp and share your dates, group size, and the kind of experience you are looking for.', primary: 'Message on WhatsApp', phone: 'Call us directly: +994 55 207 27 24', social: 'Follow the journey' },
+  contactBlock: { eyebrow: 'Start planning', title: 'Tell us what you want to see.', text: 'Send a message on WhatsApp and share your dates, group size, and the kind of experience you are looking for.', primary: 'Message on WhatsApp', social: 'Follow the journey' },
   footer: { note: 'Private tours, guidance, and transport across Azerbaijan.', language: 'Language' },
 };
 
@@ -74,7 +74,7 @@ const arabic: Content = {
     { title: 'بحيرة مارال وجبل كاباز', text: 'مياه جبلية صافية وغابات عميقة ومناظر واسعة في غويغول.', image: sharedImages.mountains, alt: 'بحيرة مارال وجبل كاباز في أذربيجان' },
     { title: 'قصر خانات شكي', text: 'شاهد تفاصيل أحد أكثر المباني التاريخية تميزاً في أذربيجان.', image: sharedImages.culture, alt: 'الواجهة الكاملة لقصر خانات شكي في أذربيجان' },
   ] },
-  contactBlock: { eyebrow: 'ابدأ بالتخطيط', title: 'أخبرنا بما ترغب في اكتشافه.', text: 'أرسل رسالة عبر واتساب وأخبرنا بتواريخ السفر وعدد أفراد المجموعة ونوع التجربة التي تبحث عنها.', primary: 'راسلنا عبر واتساب', phone: 'للاتصال المباشر: +994 55 207 27 24', social: 'تابع رحلتك معنا' },
+  contactBlock: { eyebrow: 'ابدأ بالتخطيط', title: 'أخبرنا بما ترغب في اكتشافه.', text: 'أرسل رسالة عبر واتساب وأخبرنا بتواريخ السفر وعدد أفراد المجموعة ونوع التجربة التي تبحث عنها.', primary: 'راسلنا عبر واتساب', social: 'تابع رحلتك معنا' },
   footer: { note: 'جولات خاصة وإرشاد ونقل في جميع أنحاء أذربيجان.', language: 'اللغة' },
 };
 
@@ -101,7 +101,7 @@ const azerbaijani: Content = {
     { title: 'Maralgöl və Kəpəz dağı', text: 'Göygöldə təmiz dağ suyu, sıx meşə və geniş təbiət mənzərəsi.', image: sharedImages.mountains, alt: 'Azərbaycanda Maralgöl və Kəpəz dağı' },
     { title: 'Şəki Xan sarayı', text: 'Azərbaycanın ən seçilən tarixi binalarından birinin memarlıq detallarını kəşf edin.', image: sharedImages.culture, alt: 'Azərbaycanda Şəki Xan sarayının tam fasadı' },
   ] },
-  contactBlock: { eyebrow: 'Planlaşdırmağa başlayın', title: 'Nə görmək istədiyinizi bizə deyin.', text: 'WhatsApp-da yazın, səyahət tarixlərinizi, qrupunuzun sayını və axtardığınız təcrübəni bizimlə bölüşün.', primary: 'WhatsApp-da əlaqə saxlayın', phone: 'Birbaşa zəng üçün: +994 55 207 27 24', social: 'Səyahəti izləyin' },
+  contactBlock: { eyebrow: 'Planlaşdırmağa başlayın', title: 'Nə görmək istədiyinizi bizə deyin.', text: 'WhatsApp-da yazın, səyahət tarixlərinizi, qrupunuzun sayını və axtardığınız təcrübəni bizimlə bölüşün.', primary: 'WhatsApp-da əlaqə saxlayın', social: 'Səyahəti izləyin' },
   footer: { note: 'Azərbaycan üzrə fərdi turlar, bələdçilik və nəqliyyat.', language: 'Dil' },
 };
 
