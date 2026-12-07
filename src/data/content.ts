@@ -16,7 +16,7 @@ export type Content = {
   footer: { note: string; language: string };
 };
 
-const assetPath = (path: string) => `${import.meta.env.BASE_URL}${path.replace(/^\\/+, '')}`;
+const assetPath = (path: string) => `${import.meta.env.BASE_URL}${path.replace(/^\/+/, '')}`;
 
 const sharedImages = {
   baku: assetPath('images/baku.webp'),
